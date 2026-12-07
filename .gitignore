@@ -1,0 +1,14 @@
+# Dépendances Composer
+/vendor/
+
+# Fichiers de configuration sensibles
+.env
+
+# Bases de données locales
+*.sqlite
+*.db
+
+# Fichiers temporaires et éditeurs
+.DS_Store
+.idea/
+.vscode/
