@@ -37,10 +37,10 @@
 
 ## Étape 1 : Organisation du binôme
 
-- [x] Contexte et nom du projet choisis
-- [x] Dépôt Git partagé créé, les deux membres y ont accès
-- [x] `.gitignore` en place (au minimum `vendor/`)
-- [x] Règles de travail écrites (branches, messages de commit)
+- [terminé] Contexte et nom du projet choisis
+- [terminé] Dépôt Git partagé créé, les deux membres y ont accès
+- [terminé] `.gitignore` en place (au minimum `vendor/`)
+- [terminé] Règles de travail écrites (branches, messages de commit)
 
 **Répartition du travail pour cette étape :** 
 - Membre 1 (ETU4232)  --> Contexte et nom du projet choisis 
@@ -55,10 +55,10 @@ Je n'ai pas compris comment je devais rédiger les règles de travail selon les 
 
 ## Étape 2 : Environnement
 
-- [x] PHP installé (version : …)
-- [x] Composer installé (version : …)
-- [x] Extension `pdo_sqlite` présente (vérifiée avec `php -m`)
-- [x] Environnement identique ou comparable chez les deux membres
+- [terminé] PHP installé (version : …)
+- [terminé] Composer installé (version : …)
+- [terminé] Extension `pdo_sqlite` présente (vérifiée avec `php -m`)
+- [terminé] Environnement identique ou comparable chez les deux membres
 
 **Difficultés rencontrées et solutions trouvées :** chemin des fichier installés
 
@@ -66,7 +66,7 @@ Je n'ai pas compris comment je devais rédiger les règles de travail selon les 
 
 ## Étape 3 : Premier « Hello » avec Flight
 
-- [x] FlightPHP installé
+- [terminé] FlightPHP installé
 - [À faire] Une première route répond dans le navigateur
 - [À faire] Choix de départ : minimal / squelette (barrer la mention inutile)
 - [À faire] Le rôle de chaque dossier ou fichier principal est compris
@@ -79,9 +79,9 @@ Je n'ai pas compris comment je devais rédiger les règles de travail selon les 
 
 ## Étape 4 : Cahier des charges et note de recherche
 
-- [x] Cahier des charges lu par les deux membres
-- [x] Rôles et droits de chaque rôle définis (tableau ci-dessous)
-- [x] Réponses aux pistes de recherche commencées
+- [terminé] Cahier des charges lu par les deux membres
+- [terminé] Rôles et droits de chaque rôle définis (tableau ci-dessous)
+- [terminé] Réponses aux pistes de recherche commencées
 
 **Droits par rôle :**
 
